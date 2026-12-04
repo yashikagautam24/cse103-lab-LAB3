@@ -1,3 +1,30 @@
+# Python bytecode
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Environment files
 .env
+.venv/
+venv/
+ENV/
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
